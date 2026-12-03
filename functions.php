@@ -128,7 +128,7 @@ function spark_makeover_homepage_pillar_heading( $output, $item, $depth, $args )
 
     $key = sanitize_title( wp_strip_all_tags( $item->title ) );
     $descriptions = array(
-        'getting-started' => 'Understand your assignment, plan your time and choose a focused topic.',
+        'getting-started' => 'Understand your assignment, plan your time, focus your topic and maintain academic integrity.',
         'exploring' => 'Find reliable sources, read actively and organize your ideas.',
         'pulling-it-together' => 'Develop your draft, cite your sources and revise with confidence.',
         'putting-it-together' => 'Develop your draft, cite your sources and revise with confidence.',
