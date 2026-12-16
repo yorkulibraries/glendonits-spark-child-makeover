@@ -51,10 +51,10 @@ function glendonits_spark_child_enqueue_styles() {
 
     if ( is_page_template( 'home-page.php' ) ) {
         wp_enqueue_script(
-            'glendonits-spark-legacy-homepage-media',
-            get_template_directory_uri() . '/spark_gui.js',
+            'glendonits-spark-homepage-media',
+            get_stylesheet_directory_uri() . '/assets/js/homepage-media.js',
             array( 'jquery' ),
-            filemtime( get_template_directory() . '/spark_gui.js' ),
+            filemtime( get_stylesheet_directory() . '/assets/js/homepage-media.js' ),
             true
         );
 
