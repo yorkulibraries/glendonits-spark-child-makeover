@@ -17,6 +17,27 @@ body {
   font-family: "IBM Plex Sans", Arial, Helvetica, sans-serif;
 }
 
+/* Let the footer's mt-auto fill the space below short makeover pages. */
+body.spark-child-home,
+body.spark-child-page {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body.spark-child-home.admin-bar,
+body.spark-child-page.admin-bar {
+  min-height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
+  min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 32px));
+}
+
+.spark-york-header,
+.spark-york-footer {
+  flex-shrink: 0;
+}
+
 body h1,
 body h2,
 body h3,
