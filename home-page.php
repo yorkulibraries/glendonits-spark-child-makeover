@@ -43,11 +43,9 @@ get_header();
 				>
 			</div>
 			<div class="d-flex flex-wrap gap-2">
-				<?php if ( ! $is_french ) : ?>
-					<a class="btn btn-outline-primary" href="<?php echo esc_url( home_url( '/faculty-teaching-with-spark-what-is-spark/' ) ); ?>">
-						Faculty Guide
-					</a>
-				<?php endif; ?>
+				<a class="btn btn-outline-primary" href="<?php echo esc_url( home_url( '/faculty-teaching-with-spark-what-is-spark/' ) ); ?>">
+					<?php echo esc_html( $is_french ? 'Guide à l’intention du corps professoral' : 'Faculty Guide' ); ?>
+				</a>
 				<a class="btn btn-outline-secondary" href="<?php echo esc_url( $switch_url ); ?>" lang="<?php echo esc_attr( $switch_language ); ?>">
 					<?php echo esc_html( $switch_label ); ?>
 				</a>
