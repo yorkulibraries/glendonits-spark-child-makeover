@@ -19,6 +19,9 @@ $is_homepage    = is_page_template( 'home-page.php' );
 $document_title = is_page( 'site-map' )
 	? ( $is_french ? 'Plan du site SPARK' : 'SPARK Site Map' )
 	: 'York University';
+if ( is_page( array( 'about-spark', 'academic-innovation-fund-page' ) ) ) {
+	$document_title = get_the_title( get_queried_object_id() );
+}
 
 ?>
 <!doctype html>

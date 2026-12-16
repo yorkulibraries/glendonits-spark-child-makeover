@@ -45,12 +45,12 @@ theme; the source child theme remains independent.
 
 The parent currently ships Bootstrap 3.3.0 assets and jQuery-dependent
 integrations. The child uses pinned, local Bootstrap 5.3.8 assets on the `Home
-page` template, the site map, and module pages identified by the `spark_topic`
+page` template, the site map, About SPARK, Academic Innovation Fund, and module pages identified by the `spark_topic`
 page field. Those pages use a child-owned York-style header and footer. Module
 pages render their section menu, page content, resources, progress, and page
 navigation in a responsive Bootstrap 5 layout. The site map preserves its
 CMS-managed links and arranges topics in responsive cards. Other pages without
-`spark_topic` still use the parent's existing rendering. Bootstrap 3 styles
+`spark_topic` still use the parent's existing rendering unless specifically migrated. Bootstrap 3 styles
 and Bootstrap-specific integrations are dequeued on migrated pages. See
 [BOOTSTRAP5-MIGRATION.md](./BOOTSTRAP5-MIGRATION.md) for the migration
 requirements and acceptance checklist. Do not load Bootstrap 3 and 5 globally
@@ -79,6 +79,14 @@ Lesson — Bottom Resources** in the page editor's Template setting. This uses
 `page-bottomresources.php`. Both layouts reuse the existing language-specific
 resource fields.
 
-The homepage, site map, and `spark_topic` module pages have child-theme
+About SPARK and Academic Innovation Fund use the automatic slug templates
+`page-about-spark.php` and `page-academic-innovation-fund-page.php`. Both load
+`includes/information-page.php`, which renders the page title, main English
+content and existing `content_fr`/`title_fr` fields in a responsive Bootstrap 5
+layout. French pages without translated content fall back to the English body,
+marked with `lang="en"`. Page content and links remain managed in WordPress.
+No template selection is needed for pages using Default Template.
+
+The homepage, site map, information pages above, and `spark_topic` module pages have child-theme
 templates; other inherited SPARK pages still use the parent's existing layout
 and assets until they are specifically migrated in the child.

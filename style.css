@@ -615,6 +615,31 @@ body textarea {
   display: flow-root;
 }
 
+/* Information pages share the makeover branding and readable lesson styles. */
+.spark-information-content {
+  max-width: 70rem;
+}
+
+.spark-information-body {
+  display: flow-root;
+}
+
+.spark-information-body p {
+  margin-bottom: 1.25rem;
+}
+
+.spark-information-body img {
+  max-width: 100% !important;
+  height: auto;
+}
+
+.spark-information-body a {
+  color: #a91229;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
 /* Some legacy lessons embed their own obsolete progress/navigation block.
  * The makeover templates render accessible replacements outside the body. */
 .spark-module-lesson-body .content-bottom-navbar {

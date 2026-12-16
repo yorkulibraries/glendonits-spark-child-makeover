@@ -5,7 +5,7 @@ require_once __DIR__ . '/includes/module-context.php';
  * Load child styles after the parent theme and its accessibility styles.
  */
 function glendonits_spark_is_bootstrap5_page() {
-	if ( is_page_template( 'home-page.php' ) || is_page( 'site-map' ) ) {
+	if ( is_page_template( 'home-page.php' ) || is_page( array( 'site-map', 'about-spark', 'academic-innovation-fund-page' ) ) ) {
 		return true;
 	}
 
