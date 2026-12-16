@@ -109,7 +109,8 @@ body textarea {
   --bs-link-hover-color-rgb: 192, 20, 47;
 }
 
-.spark-child-home .btn-primary {
+.spark-child-home .btn-primary,
+.spark-child-page .btn-primary {
   --bs-btn-color: #fff;
   --bs-btn-bg: var(--bs-primary);
   --bs-btn-border-color: var(--bs-primary);
@@ -139,9 +140,8 @@ body textarea {
   --bs-link-hover-color-rgb: 192, 20, 47;
 }
 
-.spark-child-page .spark-york-tools .btn-primary {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: var(--bs-primary);
+.spark-child-page .btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
   --bs-btn-border-color: var(--bs-primary);
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #c0142f;
@@ -149,6 +149,9 @@ body textarea {
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: #b5132c;
   --bs-btn-active-border-color: #a91229;
+  --bs-btn-disabled-color: var(--bs-primary);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--bs-primary);
   --bs-btn-focus-shadow-rgb: 227, 24, 55;
 }
 
