@@ -38,11 +38,11 @@ $module_groups  = array(
 	),
 	20 => array(
 		'menu'  => 'exploring',
-		'title' => $is_french ? 'Explorer' : 'Exploring',
+		'title' => $is_french ? 'Approfondir un sujet' : 'Exploring',
 	),
 	30 => array(
 		'menu'  => 'pulling-it-together',
-		'title' => $is_french ? 'Rassembler les idées' : 'Putting It Together',
+		'title' => $is_french ? 'Organiser et exécuter le travail' : 'Putting It Together',
 	),
 	40 => array(
 		'menu'  => 'faculty',
