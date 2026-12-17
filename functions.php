@@ -132,9 +132,9 @@ function spark_makeover_homepage_pillar_heading( $output, $item, $depth, $args )
         'exploring' => 'Find reliable sources, read actively and organize your ideas.',
         'pulling-it-together' => 'Develop your draft, cite your sources and revise with confidence.',
         'putting-it-together' => 'Develop your draft, cite your sources and revise with confidence.',
-        'commencer-le-travail' => 'Comprenez les exigences du travail, planifiez votre temps et choisissez un sujet.',
-        'approfondir-un-sujet' => 'Trouvez des sources fiables, lisez activement et organisez vos idées.',
-        'organiser-et-executer-le-travail' => 'Rédigez votre travail, citez vos sources et révisez avec confiance.',
+        'commencer-le-travail' => 'Comprenez les consignes de votre travail, planifiez votre temps, précisez votre sujet et respectez les principes d’intégrité académique.',
+        'approfondir-un-sujet' => 'Trouvez des sources fiables, pratiquez la lecture active et organisez vos idées.',
+        'organiser-et-executer-le-travail' => 'Dévéloppez votre ébauche, citez vos sources et révisez votre travail en toute confiance.',
     );
     $description = trim( (string) $item->description );
     if ( '' === $description ) {
